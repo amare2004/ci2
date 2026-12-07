@@ -1,0 +1,51 @@
+body {
+  color: #222;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 2rem auto;
+  max-width: 52rem;
+  padding: 0 1rem;
+}
+
+form {
+  align-items: start;
+  display: grid;
+  gap: 0.6rem;
+  max-width: 40rem;
+}
+
+input {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.6rem;
+}
+
+button {
+  cursor: pointer;
+  justify-self: start;
+  padding: 0.55rem 0.9rem;
+}
+
+button:disabled {
+  cursor: wait;
+}
+
+#status {
+  min-height: 1.5em;
+}
+
+dt {
+  font-weight: 700;
+  margin-top: 0.65rem;
+}
+
+dd {
+  margin-left: 0;
+  overflow-wrap: anywhere;
+}
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
